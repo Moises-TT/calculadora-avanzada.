@@ -1,0 +1,98 @@
+/* esto reinicia absolutamente todo para que haiga ningun error */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+
+
+body {
+    background-color: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+
+
+.contenedor_general{
+    width: 450px;
+    height: auto;
+    background-color: #343a407e ;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px #151515;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    color: #fff;
+    padding: 10px;
+}
+
+
+
+.contenedor_resultado{
+    width: 415px;
+    height: 65px;
+    border-radius: 9px;
+    margin-top: 20px;
+    box-shadow: 0px 0px 4px #000;
+}
+
+.resultado{
+    text-align: right;
+    margin-top: 25px; 
+    margin-right: 7px;
+}
+
+
+
+.botones_generales{
+    padding: 20px;
+}
+
+
+.botones:active{
+    transform: scale(0.96);
+}
+.botones:hover{
+    background-color: #3d3d3d68;
+    cursor: pointer;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.537);
+}
+.botones{
+    width: 100px;
+    height: 60px;
+    border: none;
+    border-radius: 20px;
+    background-color: #121212;
+    color: #fff;
+    box-shadow: 0px 0px 2px black;
+    transition:background-color 0.3s;
+}
+
+
+
+
+.gris:hover{
+    background-color: #9c9c9c3e;
+}
+.gris{
+    background-color: #3d3d3d68;
+}
+
+
+.claro:hover{
+    background-color: #ffffffe4;
+    
+}
+.claro{
+    background-color: #ffffffa4;
+    color: #000;
+}
